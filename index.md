@@ -1,5 +1,6 @@
 ## Table of Contents
 
+* [End of Development](#end-of-development)
 * [Project Overview & Goals](#project-overview--goals)
 * [Live Deployment](#live-deployment)
 * [Team Contract](#team-contract)
@@ -8,6 +9,10 @@
 * [Planned Features](#planned-features)
 * [Future Enhancements](#future-enhancements)
 * [Milestones](#milestones)
+
+## End of Development
+
+Club Hale is no longer being developed, and its members have transferred to the Rainbow Gyms project. To learn more, please visit the [Rainbow Gyms homepage](https://rainbow-gyms.github.io/).
 
 ## Project Overview & Goals
 
@@ -116,3 +121,10 @@ On this page, site admins will be able to manage the account privileges of users
 #### Room for Improvement?
 
 After reflecting on the process we've made during this segment of the project, we believe that we need to make a better effort to adhere to the “commit early and often” principle. We've only been making one commit per issue, and the commit messages don't provide much insight into the process behind the code. We aim to improve the quality and frequency of our code commits as we work towards Milestone 2.
+
+
+<blockquote>
+When I was being trained at my job, their policy was essentially "commit when complete", so I'm used to only commiting my code when I've completed a task or issue. That's a habit that unfortunately found it's way into this project, which is something I intend to work on.
+</blockquote>
+- Tayten Yau<br>
+<em>Member of Club Hale</em>
